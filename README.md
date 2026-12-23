@@ -55,6 +55,8 @@ flowchart LR
 
 ### Вариант А — предпросмотр без загрузки модели (демо-режим)
 
+**Windows (one command):** run `start-dev.cmd` (opens API + Web in two terminals).
+
 ```bash
 cd backend
 python -m venv .venv
