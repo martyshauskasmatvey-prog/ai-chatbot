@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/martyshauskasmatvey-prog/ai-chatbot/actions/workflows/ci.yml/badge.svg)](.github/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=black)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
@@ -24,6 +25,10 @@
 - 🔒 **Лимит запросов** на IP (настраивается), валидация входных данных, `/api/health` со статусом модели.
 - 🧪 **6 автотестов** API + CI (GitHub Actions:syntax check, unittest, `npm run build`).
 - 🐳 **Docker / docker-compose** с volume для БД и healthcheck.
+
+## Скриншот
+
+![AI Chatbot — streaming-чат и история диалогов](docs/screenshot.png)
 
 ## Архитектура
 
